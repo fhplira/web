@@ -12,12 +12,18 @@
 
     <header class="header">
         <div class="logo">Meu Portfólio</div>
-        <nav>
+        
+        <div class="header-controls">
+            <button id="btn-tema" class="btn-icon" title="Alternar Tema">🌙</button>
+            <button id="btn-menu-mobile" class="btn-icon hamburger" title="Menu">☰</button>
+        </div>
+
+        <nav id="nav-menu">
             <ul class="nav-links">
-                <li><a href="#sobre">Sobre mim</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#portfolio">Portfólio</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre" class="nav-link active">Sobre mim</a></li>
+                <li><a href="#formacao" class="nav-link">Formação</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
             </ul>
         </nav>
     </header>
@@ -53,13 +59,12 @@
                     <div class="projeto-card">
                         <h3>Sistema de Biblioteca</h3>
                         <p>Sistema Desktop para uma biblioteca universitária.</p>
-                        <a href="https://github.com/fhplira/lpoo_2023.2.git" class="btn">Ver Projeto</a>
+                        <a href="https://github.com/fhplira/lpoo_2023.2.git" class="btn" target="_blank">Ver Projeto</a>
                     </div>
                     <div class="projeto-card">
                         <h3>Scripting e Automação</h3>
-                        <p>Criação de scripts para capturar e analisar dados de hardware de máquinas de um parque computacional.
-                        </p>
-                        <a href="https://github.com/fhplira/hardware_monitor.git" class="btn">Ver Projeto</a>
+                        <p>Criação de scripts para capturar e analisar dados de hardware de máquinas de um parque computacional.</p>
+                        <a href="https://github.com/fhplira/hardware_monitor.git" class="btn" target="_blank">Ver Projeto</a>
                     </div>
                 </div>
             </div>
@@ -102,6 +107,15 @@
     </footer>
 
     <script src="script.js"></script>
+
+    <div id="modal-mensagem" class="modal hidden">
+        <div class="modal-content">
+            <span id="fechar-modal" class="close-btn">&times;</span>
+            <h3 id="modal-titulo">Sucesso!</h3>
+            <p id="modal-texto">Sua mensagem foi enviada com sucesso. Retornarei em breve!</p>
+        </div>
+    </div>
+    
 </body>
 
 </html>
