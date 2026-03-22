@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Meu Portfólio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2>Sobre mim</h2>
+                <p>Sou uma pessoa curiosa, fascinada por soluções práticas de problemas que derivam de análises objetivas. Sou introvertida, valorizo uma comunicação eficaz e as relações interpessoais. Adoto uma abordagem proativa em busca de autoaperfeiçoamento, sempre atenta às minhas necessidades de crescimento, considerando feedbacks como peças essenciais nesse processo.</p>
+            </div>
+        </section>
+
+        <section id="formacao" class="section bg-light">
+            <div class="container">
+                <h2>Formação</h2>
+                <ul class="lista-formacao">
+                    <li><strong>Idiomas:</strong> Inglês Técnico.</li>
+                    <li><strong>Formação Acadêmica:</strong> Bacharelado em Serviço Social.
+                        <ul class="sublista">
+                            <li><strong>Concluída:</strong> Bacharelado em Serviço Social, UFPE, 2022</li>
+                            <li><strong>Em andamento:</strong> Análise e Desenvolvimento de Sistemas, Uninter, 2028</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <p>Confira alguns dos projetos práticos que desenvolvi:</p>
+                <div class="projetos-grid">
+                    <div class="projeto-card">
+                        <h3>Sistema de Biblioteca</h3>
+                        <p>Sistema Desktop para uma biblioteca universitária.</p>
+                        <a href="https://github.com/fhplira/lpoo_2023.2.git" class="btn">Ver Projeto</a>
+                    </div>
+                    <div class="projeto-card">
+                        <h3>Scripting e Automação</h3>
+                        <p>Criação de scripts para capturar e analisar dados de hardware de máquinas de um parque computacional.
+                        </p>
+                        <a href="https://github.com/fhplira/hardware_monitor.git" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section bg-light">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Tem alguma proposta ou dúvida? Me envie uma mensagem!</p>
+
+                <form id="form-contato" class="formulario">
+                    <div class="input-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                        <span class="erro" id="erro-nome"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                        <span class="erro" id="erro-email"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"
+                            placeholder="Escreva sua mensagem aqui..."></textarea>
+                        <span class="erro" id="erro-mensagem"></span>
+                    </div>
+
+                    <button type="submit" id="btn-enviar" class="btn">Enviar Mensagem</button>
+                    <div id="mensagem-sucesso" class="sucesso-msg hidden">Mensagem enviada com sucesso!</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por mim ;).</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
